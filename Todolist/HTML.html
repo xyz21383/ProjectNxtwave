@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+     <link rel="stylesheet" href="CSS.css">
+    <title>Sanjay's Todo Manager</title>
+
+</head>
+
+<body>
+    <header>
+        <h1>Todo List</h1>
+        <div class="themeSwitch">
+            <span id="themeText">Light</span>
+            <div class="switch" id="themeSwitch">
+                <div class="knob"></div>
+            </div>
+        </div>
+    </header>
+
+    <section class="task-form">
+        <input id="title" type="text" placeholder="Enter task..." required />
+        <div style="display:flex; gap:10px;">
+            <select id="priority">
+                <option>Medium</option>
+                <option>High</option>
+                <option>Low</option>
+            </select>
+            <input id="deadline" type="date" />
+        </div>
+        <div style="display:flex; gap:10px;">
+            <button id="addBtn" class="btn">Add Task</button>
+            <button id="resetBtn" class="btn ghost" type="button">Reset</button>
+        </div>
+    </section>
+
+    <section class="filters">
+        <select id="filterPriority">
+            <option value="all">All Priorities</option>
+            <option value="High">High</option>
+            <option value="Medium">Medium</option>
+            <option value="Low">Low</option>
+        </select>
+        <select id="filterDeadline">
+            <option value="all">All Deadlines</option>
+            <option value="overdue">Overdue</option>
+            <option value="today">Due Today</option>
+            <option value="upcoming">Upcoming</option>
+        </select>
+    </section>
+
+    <section>
+        <div id="taskList" class="list"></div>
+        <div id="empty" style="text-align:center; margin-top:1rem; display:none;">No tasks yet.</div>
+    </section>
+
+    <footer>👉 Sanjay To-Do List App</footer>
+     <script src="JS.js"></script>
+</body>
+
+</html>

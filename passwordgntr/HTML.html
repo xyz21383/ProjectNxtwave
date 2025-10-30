@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Random Password Generator</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet"  href="CSS.css">
+</head>
+
+<body>
+    <button class="theme-toggle" id="themeToggle">
+        <i class="fa-solid fa-moon"></i> Dark Mode
+    </button>
+
+    <div class="container">
+        <h2>🔐 Random Password Generator</h2>
+
+        <div class="password-box">
+            <input type="text" id="password" readonly placeholder="Your Secure Password" />
+            <i id="copyIcon" class="fa-solid fa-copy"></i>
+        </div>
+
+        <div class="options">
+            <div class="length-display">
+                <label for="lengthRange">Password Length:</label>
+                <span id="lengthValue">12</span>
+            </div>
+            <input type="range" id="lengthRange" min="6" max="32" value="12" />
+
+            <label><input type="checkbox" id="includeUppercase" checked /> Include Uppercase (A-Z)</label>
+            <label><input type="checkbox" id="includeLowercase" checked /> Include Lowercase (a-z)</label>
+            <label><input type="checkbox" id="includeNumbers" checked /> Include Numbers (0-9)</label>
+            <label><input type="checkbox" id="includeSymbols" checked /> Include Symbols (!@#$%^&*)</label>
+        </div>
+
+        <button class="generate-btn" id="generateBtn">Generate Password</button>
+    </div>
+
+    <div class="notification" id="notification">Password Copied!</div>
+    <script src="JS.js"></script>
+</body>
+
+</html>

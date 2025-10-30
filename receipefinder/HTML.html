@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sanjay’s Recipe Finder Kitchen</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="CSS.css">
+   
+
+</head>
+
+<body>
+    <header>
+        <a href="#" class="logo"><img src="https://cdn-icons-png.flaticon.com/512/2921/2921822.png" alt="Logo"> Sanjay’s Recipe Finder Kitchen</a>
+        <div class="search-bar">
+            <input type="text" id="searchInput" placeholder="Search recipes...">
+            <button id="searchBtn">Search</button>
+            <button id="clearBtn">Clear</button>
+        </div>
+        <div class="button-group">
+            <button id="favoritesBtn">View Favorites</button>
+            <button id="techBtn">Tech Stack</button>
+            <button id="themeToggle" class="theme-toggle">🌙</button>
+        </div>
+    </header>
+
+    <main>
+        <h2 class="section-title">Favorite Recipes</h2>
+        <div class="recipes" id="favoriteRecipes"></div>
+
+        <h2 class="section-title">Search Results</h2>
+        <div class="recipes" id="recipeResults"></div>
+    </main>
+
+    <footer>
+        <div><i class="fa-solid fa-mobile-screen-button"></i> 9634467125</div>
+        <div><i class="fa-solid fa-envelope"></i> sanjayrajouriya23@gmail.com</div>
+        <div><i class="fa-brands fa-instagram"></i> @rajouriya.sanjay</div>
+        <div>© 2025 Sanjay’s Recipe Finder Kitchen. All Rights Reserved.</div>
+    </footer>
+
+    <!-- Recipe Detail Modal -->
+    <div class="modal" id="detailModal">
+        <div class="modal-content">
+            <span class="close-btn" id="closeModal">&times;</span>
+            <img id="detailImage" src="" alt="Recipe Image">
+            <h2 id="detailTitle"></h2>
+            <p><strong>Category:</strong> <span id="detailCategory"></span></p>
+            <p><strong>Area:</strong> <span id="detailArea"></span></p>
+            <p><strong>Instructions:</strong></p>
+            <p id="detailInstructions"></p>
+        </div>
+    </div>
+
+    <!-- Tech Stack Modal -->
+    <div class="modal" id="techModal">
+        <div class="modal-content">
+            <span class="close-btn" id="closeTech">&times;</span>
+            <h2>Tech Stack Used</h2>
+            <ul style="line-height:1.8;">
+                <li><strong>HTML</strong> – Structure and layout</li>
+                <li><strong>CSS</strong> – Styling and responsiveness</li>
+                <li><strong>JavaScript</strong> – Interactivity and API integration</li>
+            </ul>
+        </div>
+    </div>
+
+
+     <script src="JS.js"></script>
+</body>
+
+</html>

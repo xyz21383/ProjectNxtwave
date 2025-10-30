@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+       <link rel="stylesheet" href="CSS.css">
+    <title>Animated Step Progress Bar</title>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Animated Step Progress Bar</h1>
+
+        <div class="progress-container" id="progressContainer">
+            <div class="progress" id="progress"></div>
+            <div class="circle active" data-step="Step 1" data-description="Getting Started">✔️</div>
+            <div class="circle" data-step="Step 2" data-description="Profile Setup">❌</div>
+            <div class="circle" data-step="Step 3" data-description="Preferences">❌</div>
+            <div class="circle" data-step="Step 4" data-description="Confirmation">❌</div>
+            <div class="circle" data-step="Step 5" data-description="Complete">❌</div>
+        </div>
+
+        <div class="buttons">
+            <button id="prev" disabled>Previous</button>
+            <button id="next">Next</button>
+            <button id="auto">Auto Progress</button>
+        </div>
+    </div>
+
+     <script src="JS.js"></script>
+</body>
+
+</html>
